@@ -7,6 +7,7 @@ env/
 .env/
 ENV/
 ENV/local/
+game_state.jsonl
 
 # ==========================================
 # Pygame & Game Development Artifacts
