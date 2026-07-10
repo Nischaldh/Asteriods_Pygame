@@ -1,0 +1,41 @@
+# ==========================================
+# Python Virtual Environments (venv)
+# ==========================================
+venv/
+.venv/
+env/
+.env/
+ENV/
+ENV/local/
+
+# ==========================================
+# Pygame & Game Development Artifacts
+# ==========================================
+# If you bundle your Pygame app into an executable using PyInstaller
+dist/
+build/
+*.spec
+
+# Crash dumps or auto-saved logs from testing
+*.log
+crash_dumps/
+
+# Personal local assets/testing media (uncomment if you want local testing assets ignored)
+# test_assets/
+# local_highscores.txt
+
+# ==========================================
+# Python Bytecode and Cache (Keep repo clean)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# ==========================================
+# Operating System & IDE Files
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
