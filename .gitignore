@@ -8,6 +8,7 @@ env/
 ENV/
 ENV/local/
 game_state.jsonl
+game_events.jsonl
 
 # ==========================================
 # Pygame & Game Development Artifacts
